@@ -1,0 +1,12 @@
+# Generated health-check reports
+reports/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local environment
+.env
+.env.*
+!.env.example
